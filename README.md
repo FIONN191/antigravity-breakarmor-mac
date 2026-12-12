@@ -7,6 +7,10 @@
 
 > **Fork / macOS 移植说明**：本项目基于原作者 [@Dgkncn](https://github.com/Dgkncn)（`nnnnbbbplus`）的 [Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor) 移植，新增 macOS 支持（`Install-Mac.sh`、`Verify-OneClick.command`、`Uninstall-Mac.sh` 等）。
 
+### 跨平台桌面客户端（Windows + macOS 通用）
+- **macOS**：双击 `Start-Desktop-Mac.command`（或终端运行 `python3 BreakArmor-Desktop.py`）
+- **Windows**：双击 `Start-Desktop-Win.cmd`（或运行 `pythonw BreakArmor-Desktop.py`）
+
 ### macOS 快速使用
 - **一键安装**：双击 `Install-OneClick.command`（或终端执行 `./Install-Mac.sh --force --auto-restart`）
 - **安装校验**：双击 `Verify-OneClick.command`（或终端执行 `./verify-install.sh`）
