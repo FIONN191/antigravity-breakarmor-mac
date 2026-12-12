@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.tmp
+*.bak
+*.bak-*
+backups/update-freeze-*
+materials/evidence/*.json
+dist-release/
+*.zip
