@@ -1,4 +1,5 @@
 [![Twitter Contact](https://img.shields.io/badge/Twitter_%2F_X-@zixunclub-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/zixunclub)
+[![Direct Download](https://img.shields.io/badge/直接下载_ZIP-Windows_%2B_macOS-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FIONN191/antigravity-breakarmor-mac/archive/refs/heads/main.zip)
 
 > 🐦 **有任何问题联系推特：[https://x.com/zixunclub](https://x.com/zixunclub)（`@zixunclub`）**  
 > ✦ **作者 / 归属**：`nnnnbbbplus`（[@Dgkncn](https://github.com/Dgkncn)）
